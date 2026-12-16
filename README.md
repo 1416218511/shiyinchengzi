@@ -2,7 +2,33 @@
 
 本地离线语音转字幕工具。导入音频或视频，直接出带时间轴的字幕，支持 TXT / SRT / VTT / JSON / ASS 五种导出格式。识别全程在本机完成，音视频不上传、不联网。
 
-![转写页](docs/screenshots/asr-dark.png)
+![转写页 · 深色主题 · 自动分出三个说话人](docs/screenshots/ui-asr-dark.png)
+
+## 界面
+
+**转写页（浅色）**：左边波形、播放头、区间截取和引擎选择，右边逐句结果，点句子直接改字。
+
+![转写页 · 浅色主题](docs/screenshots/ui-asr-light.jpg)
+
+**模型库**：七个模型一屏排开，每个都标了体积、速度、显存占用和适用素材，点「下载」补齐，删掉目录也能自动识别回来。
+
+![模型库](docs/screenshots/ui-models.jpg)
+
+**设置 · 运行组件**：CUDA 加速（cu128 / cu118）一键装、一键卸，装在哪都行；VibeVoice 的精度按显存选 4bit / 8bit / bf16。
+
+![设置 · 运行组件](docs/screenshots/ui-settings-gpu.jpg)
+
+## 三种引擎怎么选
+
+同一段 3 分 27 秒中文素材（408 字），三个引擎各跑一遍，逐字比对：
+
+![三种引擎转写准确率对比](docs/screenshots/bench-accuracy.png)
+
+对号入座：
+
+![模型选择 · 按场景挑](docs/screenshots/model-picker.png)
+
+数据来自本机实测（RTX 5050，VibeVoice 取 8B / 4bit），不是公开榜单调分，只作横向参考。一句话记法：**有 N 卡、要交成品字幕 → VibeVoice；没独显或只有 A 卡 → SenseVoice；外语或小语种 → Whisper medium。**
 
 ## 功能
 
