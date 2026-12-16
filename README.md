@@ -51,7 +51,7 @@
 
 ## 下载成品
 
-到 [Releases](../../releases) 下载 `shiyinchengzi-v1.0.0.zip`（1.46 GB）。解压后双击 `拾音成字.exe`，绿色免安装。
+到 [Releases](../../releases) 下载 `ShiyinChengzi-v1.0.0-win64.zip`（1.46 GB）。解压后双击 `拾音成字.exe`，绿色免安装。
 
 包内自带 Python 3.12 运行时，以及 SenseVoice 中文增强（894 MB）、Whisper tiny、FunASR 标点模型，解压就能转。没带 VibeVoice-ASR 8B（15.5 GB，需 NVIDIA 显卡）和 CUDA 加速组件，需要时进「模型库」页和「设置 → 运行组件」按需下载，也可以自行下载后放进 `models` 目录。
 
