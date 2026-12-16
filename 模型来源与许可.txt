@@ -1,0 +1,33 @@
+拾音成字 · 模型来源与许可
+================================================
+
+Whisper（五档：tiny / base / small / medium / large-v3）
+· 来源：OpenAI Whisper 的 CTranslate2 转换版，仓库 Systran/faster-whisper-<size>
+· 网站：https://huggingface.co/Systran/faster-whisper-small （把 small 换成对应档位）
+· 许可：MIT（可商用，保留版权声明即可）
+· 本软件用 faster-whisper（CTranslate2）推理，GPU 走 float16，CPU 走 int8。
+
+SenseVoice（中文增强）
+· 来源：阿里通义 FunAudioLLM / SenseVoice-Small，sherpa-onnx 适配版
+· 仓库：csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+· 网站：https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+· 许可：模型随 FunAudioLLM 开源（Apache-2.0 系），可商用；本软件用 sherpa-onnx 2.0.4 在 CPU 上推理。
+· 随包附带的是全精度版（model.onnx，约 894 MB），精度优先。
+
+中英标点模型（自动补句号、逗号）
+· 来源：FunASR / ModelScope 的 punc_ct-transformer_zh-cn-common-vocab272727，sherpa-onnx 转换的 int8 版
+· 模型页：https://modelscope.cn/models/iic/punc_ct-transformer_zh-cn-common-vocab272727-pytorch
+· 下载页：https://github.com/k2-fsa/sherpa-onnx/releases/tag/punctuation-models
+· 许可：随 FunASR 开源（Apache-2.0 系）；只做本地标点恢复，不联网。
+
+下载镜像
+· 本软件在线下载走 https://hf-mirror.com（Hugging Face 国内镜像），失败时可直接用上面的官方地址手动下载。
+
+GPU 加速组件（可选，不含在基础包内）
+· 来源：PyTorch 官方 CUDA 12.8 构建，版本 2.8.0+cu128
+· 网站：https://download.pytorch.org/whl/cu128
+· 许可：BSD-3-Clause；仅在用户点击「下载并启用 GPU 加速」时下载，不随基础包分发。
+
+说明
+· 两个引擎都是「本地推理」，识别过程不联网、不上传音视频；只有点「下载」时才联网。
+· Whisper 多语种、抗噪好；SenseVoice 中文标点与数字规范化更好，且不占显存。可按素材切换。

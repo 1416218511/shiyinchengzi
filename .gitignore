@@ -1,0 +1,32 @@
+# ---- 运行时与模型（体积过大，不入库，由程序内下载）----
+runtime/
+models/
+sensevoice/
+punctuation/
+
+# ---- 运行产物 ----
+outputs/
+logs/
+图/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 构建与发布 ----
+dist/
+build/
+*.spec
+*.zip
+*.7z
+*.exe
+
+# ---- 本地配置 ----
+config.json
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
